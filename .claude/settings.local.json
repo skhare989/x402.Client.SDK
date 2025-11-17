@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "Bash(Get-ChildItem -Path \"C:\\Repos\\x402.NET\\X402.Client.SDK\" -Directory -Name)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

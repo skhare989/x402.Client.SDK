@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Repos\\x402.NET\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE72E1A-CE23-2ACE-EBDC-6740C5C8E48F}|X402.Client.SDK\\X402.Client.SDK.csproj|c:\\repos\\x402.net\\x402.client.sdk\\models\\tokenoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE72E1A-CE23-2ACE-EBDC-6740C5C8E48F}|X402.Client.SDK\\X402.Client.SDK.csproj|solutionrelative:x402.client.sdk\\models\\tokenoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE72E1A-CE23-2ACE-EBDC-6740C5C8E48F}|X402.Client.SDK\\X402.Client.SDK.csproj|c:\\repos\\x402.net\\x402.client.sdk\\wallet\\privatekeywalletprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE72E1A-CE23-2ACE-EBDC-6740C5C8E48F}|X402.Client.SDK\\X402.Client.SDK.csproj|solutionrelative:x402.client.sdk\\wallet\\privatekeywalletprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE72E1A-CE23-2ACE-EBDC-6740C5C8E48F}|X402.Client.SDK\\X402.Client.SDK.csproj|c:\\repos\\x402.net\\x402.client.sdk\\x402.client.sdk.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{ABE72E1A-CE23-2ACE-EBDC-6740C5C8E48F}|X402.Client.SDK\\X402.Client.SDK.csproj|solutionrelative:x402.client.sdk\\x402.client.sdk.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE72E1A-CE23-2ACE-EBDC-6740C5C8E48F}|X402.Client.SDK\\X402.Client.SDK.csproj|c:\\repos\\x402.net\\x402.client.sdk\\wallet\\interface\\iwalletprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE72E1A-CE23-2ACE-EBDC-6740C5C8E48F}|X402.Client.SDK\\X402.Client.SDK.csproj|solutionrelative:x402.client.sdk\\wallet\\interface\\iwalletprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE72E1A-CE23-2ACE-EBDC-6740C5C8E48F}|X402.Client.SDK\\X402.Client.SDK.csproj|c:\\repos\\x402.net\\x402.client.sdk\\models\\cachedsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE72E1A-CE23-2ACE-EBDC-6740C5C8E48F}|X402.Client.SDK\\X402.Client.SDK.csproj|solutionrelative:x402.client.sdk\\models\\cachedsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE72E1A-CE23-2ACE-EBDC-6740C5C8E48F}|X402.Client.SDK\\X402.Client.SDK.csproj|c:\\repos\\x402.net\\x402.client.sdk\\models\\extensions\\addressextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE72E1A-CE23-2ACE-EBDC-6740C5C8E48F}|X402.Client.SDK\\X402.Client.SDK.csproj|solutionrelative:x402.client.sdk\\models\\extensions\\addressextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE72E1A-CE23-2ACE-EBDC-6740C5C8E48F}|X402.Client.SDK\\X402.Client.SDK.csproj|c:\\repos\\x402.net\\x402.client.sdk\\models\\extensions\\amountextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE72E1A-CE23-2ACE-EBDC-6740C5C8E48F}|X402.Client.SDK\\X402.Client.SDK.csproj|solutionrelative:x402.client.sdk\\models\\extensions\\amountextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TokenOption.cs",
+              "DocumentMoniker": "C:\\Repos\\x402.NET\\X402.Client.SDK\\Models\\TokenOption.cs",
+              "RelativeDocumentMoniker": "X402.Client.SDK\\Models\\TokenOption.cs",
+              "ToolTip": "C:\\Repos\\x402.NET\\X402.Client.SDK\\Models\\TokenOption.cs",
+              "RelativeToolTip": "X402.Client.SDK\\Models\\TokenOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:38:18.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "X402.Client.SDK",
+              "DocumentMoniker": "C:\\Repos\\x402.NET\\X402.Client.SDK\\X402.Client.SDK.csproj",
+              "RelativeDocumentMoniker": "X402.Client.SDK\\X402.Client.SDK.csproj",
+              "ToolTip": "C:\\Repos\\x402.NET\\X402.Client.SDK\\X402.Client.SDK.csproj",
+              "RelativeToolTip": "X402.Client.SDK\\X402.Client.SDK.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-17T09:38:57.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IWalletProvider.cs",
+              "DocumentMoniker": "C:\\Repos\\x402.NET\\X402.Client.SDK\\Wallet\\Interface\\IWalletProvider.cs",
+              "RelativeDocumentMoniker": "X402.Client.SDK\\Wallet\\Interface\\IWalletProvider.cs",
+              "ToolTip": "C:\\Repos\\x402.NET\\X402.Client.SDK\\Wallet\\Interface\\IWalletProvider.cs",
+              "RelativeToolTip": "X402.Client.SDK\\Wallet\\Interface\\IWalletProvider.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T18:53:36.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CachedSession.cs",
+              "DocumentMoniker": "C:\\Repos\\x402.NET\\X402.Client.SDK\\Models\\CachedSession.cs",
+              "RelativeDocumentMoniker": "X402.Client.SDK\\Models\\CachedSession.cs",
+              "ToolTip": "C:\\Repos\\x402.NET\\X402.Client.SDK\\Models\\CachedSession.cs",
+              "RelativeToolTip": "X402.Client.SDK\\Models\\CachedSession.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAuwAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T18:53:00.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddressExtensions.cs",
+              "DocumentMoniker": "C:\\Repos\\x402.NET\\X402.Client.SDK\\Models\\Extensions\\AddressExtensions.cs",
+              "RelativeDocumentMoniker": "X402.Client.SDK\\Models\\Extensions\\AddressExtensions.cs",
+              "ToolTip": "C:\\Repos\\x402.NET\\X402.Client.SDK\\Models\\Extensions\\AddressExtensions.cs",
+              "RelativeToolTip": "X402.Client.SDK\\Models\\Extensions\\AddressExtensions.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAewAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:59:03.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AmountExtensions.cs",
+              "DocumentMoniker": "C:\\Repos\\x402.NET\\X402.Client.SDK\\Models\\Extensions\\AmountExtensions.cs",
+              "RelativeDocumentMoniker": "X402.Client.SDK\\Models\\Extensions\\AmountExtensions.cs",
+              "ToolTip": "C:\\Repos\\x402.NET\\X402.Client.SDK\\Models\\Extensions\\AmountExtensions.cs",
+              "RelativeToolTip": "X402.Client.SDK\\Models\\Extensions\\AmountExtensions.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:58:57.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PrivateKeyWalletProvider.cs",
+              "DocumentMoniker": "C:\\Repos\\x402.NET\\X402.Client.SDK\\Wallet\\PrivateKeyWalletProvider.cs",
+              "RelativeDocumentMoniker": "X402.Client.SDK\\Wallet\\PrivateKeyWalletProvider.cs",
+              "ToolTip": "C:\\Repos\\x402.NET\\X402.Client.SDK\\Wallet\\PrivateKeyWalletProvider.cs",
+              "RelativeToolTip": "X402.Client.SDK\\Wallet\\PrivateKeyWalletProvider.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowGUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:51:15.524Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

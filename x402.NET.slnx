@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="X402.Client.SDK/X402.Client.SDK.csproj" />
+  <Project Path="X402.Client.SDK.Tests/X402.Client.SDK.Tests.csproj" />
+  <Project Path="X402.Examples/X402.Examples.csproj" />
+</Solution>

@@ -1,0 +1,16 @@
+{
+  "x402Version": 1,
+  "scheme": "eip3009",
+  "network": "base-sepolia",
+  "payload": {
+    "from": "0x1234567890123456789012345678901234567890",
+    "to": "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb7",
+    "value": "100",
+    "validAfter": 0,
+    "validBefore": 1731615600,
+    "nonce": "0x1a2b3c4d5e6f7890abcdef1234567890abcdef1234567890abcdef1234567890",
+    "v": 28,
+    "r": "0xaabbccdd11223344556677889900aabbccdd11223344556677889900aabbccdd",
+    "s": "0xddeeff00112233445566778899aabbccddeeff00112233445566778899aabbcc"
+  }
+}

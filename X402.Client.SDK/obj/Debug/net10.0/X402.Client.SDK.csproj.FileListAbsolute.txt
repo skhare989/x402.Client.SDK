@@ -1,0 +1,12 @@
+C:\Repos\x402.NET\X402.Client.SDK\bin\Debug\net10.0\X402.Client.SDK.deps.json
+C:\Repos\x402.NET\X402.Client.SDK\bin\Debug\net10.0\X402.Client.SDK.dll
+C:\Repos\x402.NET\X402.Client.SDK\bin\Debug\net10.0\X402.Client.SDK.pdb
+C:\Repos\x402.NET\X402.Client.SDK\obj\Debug\net10.0\X402.Client.SDK.csproj.AssemblyReference.cache
+C:\Repos\x402.NET\X402.Client.SDK\obj\Debug\net10.0\X402.Client.SDK.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repos\x402.NET\X402.Client.SDK\obj\Debug\net10.0\X402.Client.SDK.AssemblyInfoInputs.cache
+C:\Repos\x402.NET\X402.Client.SDK\obj\Debug\net10.0\X402.Client.SDK.AssemblyInfo.cs
+C:\Repos\x402.NET\X402.Client.SDK\obj\Debug\net10.0\X402.Client.SDK.csproj.CoreCompileInputs.cache
+C:\Repos\x402.NET\X402.Client.SDK\obj\Debug\net10.0\X402.Client.SDK.dll
+C:\Repos\x402.NET\X402.Client.SDK\obj\Debug\net10.0\refint\X402.Client.SDK.dll
+C:\Repos\x402.NET\X402.Client.SDK\obj\Debug\net10.0\X402.Client.SDK.pdb
+C:\Repos\x402.NET\X402.Client.SDK\obj\Debug\net10.0\ref\X402.Client.SDK.dll

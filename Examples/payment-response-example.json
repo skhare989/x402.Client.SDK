@@ -1,0 +1,5 @@
+{
+  "transactionHash": "0xabc123def456789012345678901234567890abc123def456789012345678901234",
+  "status": "settled",
+  "message": "Payment verified and settled on-chain"
+}
